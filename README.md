@@ -1,5 +1,8 @@
 # Sked Parser
 
+> [!IMPORTANT]
+> sked_parser moved into the SplusEins repo: [SplusEins/SplusEins/sked_parser](https://github.com/SplusEins/SplusEins/tree/master/sked_parser). This repository is archived.
+
 [![Python package](https://github.com/SplusEins/sked_parser/actions/workflows/python-package.yml/badge.svg?event=push)](https://github.com/SplusEins/sked_parser/actions/workflows/python-package.yml)
 
 Parses Ostfalia University [`sked`](https://www.sked.de/) timetables into a JSON format than can be used inside [SplusEins](https://github.com/SplusEins/SplusEins).
